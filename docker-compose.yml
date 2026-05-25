@@ -1,0 +1,25 @@
+services:
+  claurator:
+    build: .
+    volumes:
+      - ./config:/app/config:ro
+      - ./output:/app/output
+      - ./data:/app/data
+      - ./data/claude:/root/.claude
+    environment:
+      - CLAURATOR_CONFIG=/app/config/config.yml
+      - CLAURATOR_CLAUDE_CONFIG_DIR=/app/data/claude
+      - CLAURATOR_BASE_URL=${CLAURATOR_BASE_URL:-file://${PWD}/output}
+      - CRON_SCHEDULE=${CRON_SCHEDULE:-0 */3 * * *}
+    restart: unless-stopped
+
+  # Optional: serve feeds over HTTP for remote readers
+  web:
+    image: nginx:alpine
+    volumes:
+      - ./output:/usr/share/nginx/html:ro
+    ports:
+      - "${HTTP_PORT:-8080}:80"
+    profiles:
+      - http
+    restart: unless-stopped

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Example Feeds</title>
+  </head>
+  <body>
+    <outline text="AI &amp; LLMs" title="AI &amp; LLMs">
+      <outline type="rss" text="OpenAI Blog" xmlUrl="https://openai.com/blog/rss.xml" />
+      <outline type="rss" text="Simon Willison" xmlUrl="https://simonwillison.net/atom/everything/" />
+      <outline type="rss" text="Hugging Face Blog" xmlUrl="https://huggingface.co/blog/feed.xml" />
+      <outline type="rss" text="Google DeepMind Blog" xmlUrl="https://deepmind.google/blog/rss.xml" />
+      <outline type="rss" text="Fireship (YouTube)" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCsBjURrPoezykLs9EqgamOA" />
+    </outline>
+    <outline text="Security &amp; Breaches" title="Security &amp; Breaches">
+      <outline type="rss" text="Krebs on Security" xmlUrl="https://krebsonsecurity.com/feed/" />
+      <outline type="rss" text="Schneier on Security" xmlUrl="https://www.schneier.com/feed/atom/" />
+      <outline type="rss" text="BleepingComputer" xmlUrl="https://www.bleepingcomputer.com/feed/" />
+      <outline type="rss" text="The Hacker News" xmlUrl="https://feeds.feedburner.com/TheHackersNews" />
+      <outline type="rss" text="Troy Hunt" xmlUrl="https://www.troyhunt.com/rss/" />
+    </outline>
+    <outline text="SEO &amp; AEO" title="SEO &amp; AEO">
+      <outline type="rss" text="Search Engine Journal" xmlUrl="https://www.searchenginejournal.com/feed/" />
+      <outline type="rss" text="Ahrefs Blog" xmlUrl="https://ahrefs.com/blog/feed/" />
+      <outline type="rss" text="SparkToro (Rand Fishkin)" xmlUrl="https://sparktoro.com/blog/feed/" />
+    </outline>
+    <outline text="Dev &amp; Frameworks" title="Dev &amp; Frameworks">
+      <outline type="rss" text="Next.js Blog" xmlUrl="https://nextjs.org/feed.xml" />
+      <outline type="rss" text="The New Stack" xmlUrl="https://thenewstack.io/feed/" />
+    </outline>
+    <outline text="GitHub Trending" title="GitHub Trending">
+      <outline type="rss" text="Trending (All Languages)" xmlUrl="https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml" />
+      <outline type="rss" text="Trending Python" xmlUrl="https://mshibanami.github.io/GitHubTrendingRSS/daily/python.xml" />
+      <outline type="rss" text="Trending TypeScript" xmlUrl="https://mshibanami.github.io/GitHubTrendingRSS/daily/typescript.xml" />
+    </outline>
+    <outline text="New Tech &amp; Emerging" title="New Tech &amp; Emerging">
+      <outline type="rss" text="MIT Technology Review" xmlUrl="https://www.technologyreview.com/feed/" />
+      <outline type="rss" text="Wired" xmlUrl="https://www.wired.com/feed/rss" />
+      <outline type="rss" text="The Verge" xmlUrl="https://www.theverge.com/rss/index.xml" />
+      <outline type="rss" text="Ars Technica" xmlUrl="https://feeds.arstechnica.com/arstechnica/technology-lab" />
+    </outline>
+    <outline text="Cloud" title="Cloud">
+      <outline type="rss" text="Azure Blog" xmlUrl="https://azure.microsoft.com/en-us/blog/feed/" />
+    </outline>
+    <outline text="German Startup Scene" title="German Startup Scene">
+      <outline type="rss" text="deutsche-startups.de" xmlUrl="https://www.deutsche-startups.de/feed/" />
+      <outline type="rss" text="EU-Startups" xmlUrl="https://www.eu-startups.com/feed/" />
+      <outline type="rss" text="t3n" xmlUrl="https://t3n.de/rss.xml" />
+      <outline type="rss" text="Gruenderszene" xmlUrl="https://www.businessinsider.de/gruenderszene/feed/" />
+    </outline>
+    <outline text="General Signal" title="General Signal">
+      <outline type="rss" text="Hacker News (Top)" xmlUrl="https://hnrss.org/frontpage" />
+      <outline type="rss" text="TechCrunch AI" xmlUrl="https://techcrunch.com/category/artificial-intelligence/feed/" />
+      <outline type="rss" text="Golem.de" xmlUrl="https://rss.golem.de/rss.php?feed=RSS2.0" />
+    </outline>
+  </body>
+</opml>

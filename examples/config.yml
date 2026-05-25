@@ -1,0 +1,53 @@
+# Claurator configuration example
+# Copy to ~/.config/claurator/config.yml or ./config/config.yml (Docker)
+
+# Path to OPML file with your RSS feeds
+feeds: ./config/feeds.opml
+
+# Scoring settings
+score_threshold: 7        # Include articles scored ≥ this (0-10)
+max_age_hours: 48         # Skip articles older than this
+max_items: 50             # Max articles in each curated feed
+fetch_timeout: 15         # Per-feed HTTP timeout (seconds)
+fetch_parallel: 10        # Concurrent feed fetches
+
+# Output directory for generated RSS feeds
+output_dir: ./output
+db_path: ./data/claurator.db
+
+# Define personas — each gets its own curated feed
+personas:
+  - name: tech-founder
+    output_file: tech-founder.xml
+    feed_title: "Curated — Tech Founder"
+    feed_description: "AI-scored articles for startup founders in tech"
+    focus: |
+      AI and machine learning breakthroughs
+      Startup funding, launches, and market moves
+      SaaS strategy and growth tactics
+      Developer tools and infrastructure
+      Industry regulation affecting tech startups
+      Security breaches and cybersecurity news
+      Cloud platform updates and pricing changes
+    ignore: |
+      Sports, weather, celebrity news
+      General crime and accident reports
+      Consumer electronics reviews
+      Cryptocurrency speculation
+      Gaming industry news
+
+  - name: product
+    output_file: product.xml
+    feed_title: "Curated — Product Intelligence"
+    feed_description: "Competitor and market intelligence"
+    focus: |
+      Competitor product launches and feature updates
+      Market analysis and industry reports
+      Customer segment news and trends
+      Regulation changes affecting the product
+      Partnership announcements in the industry
+    ignore: |
+      Internal technical content
+      General news unrelated to the market
+      Academic research without practical application
+      Local news without business relevance

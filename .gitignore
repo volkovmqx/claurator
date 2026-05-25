@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Claurator runtime
+output/
+data/
+*.db
+
+# Docker
+.env
+
+# Config with personal data
+config/config.yml
+config/feeds.opml
+
+# Claude Code
+CLAUDE.md
+
+# OS
+.DS_Store
+*.swp
